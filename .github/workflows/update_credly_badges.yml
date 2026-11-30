@@ -18,7 +18,7 @@ jobs:
         uses: Sagargupta16/credly-badge-readme-action@v1
         with:
           credly-username: "vishalrao"
-          cert-keywords: "Certified, Certificate, Certification, Member, Demonstrated"
+          cert-keywords: "Certified, Certificate, Certification, Demonstrated"
           include-other: true
 
       - name: Commit changes
